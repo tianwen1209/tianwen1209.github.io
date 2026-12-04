@@ -9,15 +9,15 @@ window.SCHOLAR_STATS = {
     {
       "label": "Citations",
       "values": [
-        945,
-        898
+        949,
+        901
       ]
     },
     {
       "label": "h-index",
       "values": [
-        3,
-        3
+        4,
+        4
       ]
     },
     {
@@ -55,8 +55,8 @@ window.SCHOLAR_STATS = {
     },
     {
       "year": 2026,
-      "citations": 242
+      "citations": 245
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 };
