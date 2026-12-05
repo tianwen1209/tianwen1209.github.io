@@ -9,8 +9,8 @@ window.SCHOLAR_STATS = {
     {
       "label": "Citations",
       "values": [
-        949,
-        901
+        950,
+        902
       ]
     },
     {
@@ -23,15 +23,15 @@ window.SCHOLAR_STATS = {
     {
       "label": "i10-index",
       "values": [
-        2,
-        2
+        3,
+        3
       ]
     }
   ],
   "graph": [
     {
       "year": 2020,
-      "citations": 29
+      "citations": 30
     },
     {
       "year": 2021,
@@ -55,8 +55,8 @@ window.SCHOLAR_STATS = {
     },
     {
       "year": 2026,
-      "citations": 245
+      "citations": 246
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 };
