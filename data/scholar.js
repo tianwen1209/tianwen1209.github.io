@@ -9,8 +9,8 @@ window.SCHOLAR_STATS = {
     {
       "label": "Citations",
       "values": [
-        969,
-        919
+        972,
+        924
       ]
     },
     {
@@ -31,11 +31,11 @@ window.SCHOLAR_STATS = {
   "graph": [
     {
       "year": 2020,
-      "citations": 31
+      "citations": 30
     },
     {
       "year": 2021,
-      "citations": 64
+      "citations": 65
     },
     {
       "year": 2022,
@@ -51,12 +51,12 @@ window.SCHOLAR_STATS = {
     },
     {
       "year": 2025,
-      "citations": 181
+      "citations": 182
     },
     {
       "year": 2026,
-      "citations": 265
+      "citations": 268
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-25"
 };
