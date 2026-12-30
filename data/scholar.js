@@ -9,8 +9,8 @@ window.SCHOLAR_STATS = {
     {
       "label": "Citations",
       "values": [
-        974,
-        926
+        976,
+        927
       ]
     },
     {
@@ -58,5 +58,5 @@ window.SCHOLAR_STATS = {
       "citations": 268
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-30"
 };
