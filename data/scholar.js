@@ -3,14 +3,14 @@ window.SCHOLAR_STATS = {
   "profile": "https://scholar.google.com/citations?user=vpKvXRgAAAAJ&hl=en",
   "columns": [
     "All",
-    "Since 2021"
+    "Since 2022"
   ],
   "rows": [
     {
       "label": "Citations",
       "values": [
-        977,
-        927
+        980,
+        928
       ]
     },
     {
@@ -35,7 +35,7 @@ window.SCHOLAR_STATS = {
     },
     {
       "year": 2021,
-      "citations": 65
+      "citations": 66
     },
     {
       "year": 2022,
@@ -58,5 +58,5 @@ window.SCHOLAR_STATS = {
       "citations": 268
     }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 };
